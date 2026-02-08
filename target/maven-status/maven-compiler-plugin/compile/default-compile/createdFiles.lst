@@ -1,0 +1,6 @@
+com\br\josas\camel_infobip_sql_integration\model\dto\ConsentimentoDTO.class
+com\br\josas\camel_infobip_sql_integration\service\WhatsAppMessaginService.class
+com\br\josas\camel_infobip_sql_integration\CamelInfobipSqlIntegrationApplication.class
+com\br\josas\camel_infobip_sql_integration\config\InfobipConfiguration.class
+com\br\josas\camel_infobip_sql_integration\processor\ConsentimentoProcessor.class
+com\br\josas\camel_infobip_sql_integration\route\SqlAndInfobipRoute.class

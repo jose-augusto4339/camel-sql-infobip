@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: camel-infobip-sql-integration
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/infobip_sql_integration
+    username: root
+    password: 654654654zxA@
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.MySQLDialect
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+
+
+CRON_EXPRESSION: "0 * * * * ?"
+INFOBIP_API_KEY: "57f236ad63a8ec6949ac916ad55053a8-7f7b7b27-ee89-4888-8294-b3dd7be2c3cf"
+INFOBIP_BASE_URL: "https://y43381.api.infobip.com"
